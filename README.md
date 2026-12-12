@@ -2,7 +2,7 @@
 
 把网页游戏 [Zombie Farm Reforged](https://zombiefarmreforged.com/) 的界面翻译成简体中文的 Tampermonkey 用户脚本。
 
-**[安装最新版汉化](https://raw.githubusercontent.com/Ashena1017/zombie-farm-reforged-translation-cn/main/dist/zombie-farm-translation.user.js)** · 当前公开版本 **1.2.31**
+**[安装最新版汉化](https://raw.githubusercontent.com/Ashena1017/zombie-farm-reforged-translation-cn/main/dist/zombie-farm-translation.user.js)** · 当前公开版本 **1.2.32**
 
 **本项目开源免费，请勿购买。**
 
@@ -10,7 +10,7 @@
 
 **交流 QQ 群：1185712984**
 
-圣诞活动现已汉化。冬青果排行榜、节日恶枭、驯鹿技能和十个圣诞任务都能用中文查看。排行榜奖励按实际发奖规则显示，前 10 名能拿齐四只。
+本版润色了战斗、复活、出售物品和断线重连等提示。入侵超过 15 分钟时，提示会说明还能不能继续战斗、能否拿到奖励。
 
 脚本翻译菜单、提示、倒计时、战斗文字、道具说明，以及画在 Canvas 画布上的文字。
 词库整个装在脚本里，翻译在页面内完成，运行时不调用在线翻译服务。
