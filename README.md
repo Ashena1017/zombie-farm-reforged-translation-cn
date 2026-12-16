@@ -2,7 +2,7 @@
 
 把网页游戏 [Zombie Farm Reforged](https://zombiefarmreforged.com/) 的界面翻译成简体中文的 Tampermonkey 用户脚本。
 
-**[安装最新版汉化](https://raw.githubusercontent.com/Ashena1017/zombie-farm-reforged-translation-cn/main/dist/zombie-farm-translation.user.js)** · 当前公开版本 **1.2.32**
+**[安装最新版汉化](https://raw.githubusercontent.com/Ashena1017/zombie-farm-reforged-translation-cn/main/dist/zombie-farm-translation.user.js)** · 当前公开版本 **1.2.34**
 
 **本项目开源免费，请勿购买。**
 
@@ -10,7 +10,7 @@
 
 **交流 QQ 群：1185712984**
 
-本版润色了战斗、复活、出售物品和断线重连等提示。入侵超过 15 分钟时，提示会说明还能不能继续战斗、能否拿到奖励。
+本版补齐了「我的僵尸」和「陵墓」的新排序菜单、界面缩放设置、圣诞公告与节日宠物说明。冬青果的三档追加任务仅在本地农场开放，在线农场仍按排行榜发奖。
 
 脚本翻译菜单、提示、倒计时、战斗文字、道具说明，以及画在 Canvas 画布上的文字。
 词库整个装在脚本里，翻译在页面内完成，运行时不调用在线翻译服务。
