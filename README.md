@@ -2,7 +2,7 @@
 
 把网页游戏 [Zombie Farm Reforged](https://zombiefarmreforged.com/) 的界面翻译成简体中文的 Tampermonkey 用户脚本。
 
-**[安装最新版汉化](https://raw.githubusercontent.com/Ashena1017/zombie-farm-reforged-translation-cn/main/dist/zombie-farm-translation.user.js)** · 当前公开版本 **1.2.34**
+**[安装最新版汉化](https://raw.githubusercontent.com/Ashena1017/zombie-farm-reforged-translation-cn/main/dist/zombie-farm-translation.user.js)** · 当前公开版本 **1.2.35**
 
 **本项目开源免费，请勿购买。**
 
@@ -10,7 +10,7 @@
 
 **交流 QQ 群：1185712984**
 
-本版补齐了「我的僵尸」和「陵墓」的新排序菜单、界面缩放设置、圣诞公告与节日宠物说明。冬青果的三档追加任务仅在本地农场开放，在线农场仍按排行榜发奖。
+本版补齐了「批量催熟」的数量选择、道具用量和剩余时间，更新了绿色花花的「绽放」技能说明。僵尸收藏状态和黑市交易断线提示也有了中文说明。
 
 脚本翻译菜单、提示、倒计时、战斗文字、道具说明，以及画在 Canvas 画布上的文字。
 词库整个装在脚本里，翻译在页面内完成，运行时不调用在线翻译服务。
@@ -100,7 +100,7 @@
 翻译词库**内嵌在脚本中**，运行时不需要联网、不需要 API Key，也不调用任何在线翻译服务：
 
 - 词条来源以原版游戏官方简体中文语言包为参考，并补译重制版新增内容。
-- 当前词库规模：**4,917 条词条、821 条模板、608 个商店名**。
+- 当前词库包含 **4,954 条固定词条、835 条模板和 609 个商店名**。
 - 脚本为单文件产物，由构建流程从词库生成；`dist/` 下的文件是构建输出，请勿直接编辑。
 
 ---
